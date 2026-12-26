@@ -1,16 +1,13 @@
 {
-    "version": "6.3.8",
-    "releaseDate": "2026-11-22T12:14:02.782Z",
-    "updateType": "patch",
-    "baseVersion": "6.3.2",
-    "baseDownloadUrl": "https://github.com/anamtya-tech/Chatak_Releases/releases/download/v6.3.2/Chatak-Setup-6.3.2.exe",
-    "downloadUrl": "https://github.com/anamtya-tech/Chatak_Releases/releases/download/v6.3.2/Chatak-Setup-6.3.2.exe",
-    "sha256": "b0f9f126cb8bc8c48ef877772f0f057c9db00032ef8df7e23a7efd9a0eab6d52",
-    "fileSize": "427293584",
-    "patchUrl": "https://github.com/anamtya-tech/Chatak_Releases/releases/download/v6.3.8/Chatak-Patch-6.3.8.zip",
-    "patchSha256": "b9bb02d9719275e471f5b81eec93b16c126f25807b745e57bd5ccfdf21f5f225",
-    "patchFileSize": "23820490",
-    "changelog": "## What's New in v6.3.8\n\n### New\n- Templates panel down the left of the annotation page. It can be resized (drag its edge), hidden, and its tiles shown small in a wide grid or large in a narrow column.\n- Dictionary tab: your templates grouped by species, sorted for the event in hand (its label and suggestion first), by how common the species is here, or A-Z; species search; star species into a shortlist; click a species to see and play all its templates; one click labels the selected event(s).\n- Xeno-canto tab: search any bird and see the spectrograms of its Xeno-canto recordings, filter by song/call and quality, play them, open them on xeno-canto.org, and label from them. Uses your Xeno-canto API key.\n- iNaturalist tab: search any bird, no key needed. Spectrograms are drawn in the app from research-grade iNaturalist sound recordings, with playback and a link to each observation.\n\nIncludes 6.3.7 (Compare with file Show filter, spectrogram retry) and 6.3.6 (Compare with file with Excel/PDF reports, staying signed in).",
+    "version": "6.3.9",
+    "releaseDate": "2026-12-26T10:14:21Z",
+    "updateType": "full",
+    "baseVersion": "6.3.9",
+    "baseDownloadUrl": "https://github.com/anamtya-tech/Chatak_Releases/releases/download/v6.3.9/Chatak-Setup-6.3.9.exe",
+    "downloadUrl": "https://github.com/anamtya-tech/Chatak_Releases/releases/download/v6.3.9/Chatak-Setup-6.3.9.exe",
+    "sha256": "21962edd4acbe2a57b8894bdc76a193bbc44b92d0cfbb65595aa8709f4d4ba15",
+    "fileSize": "420975804",
+    "changelog": "## What's New in v6.3.9\n\n### Annotation and dictionary\n- Synchronize the annotation timeline and ground-truth comparison, and restore the last event and viewport when returning to annotation.\n- Improve grouped annotation, template playback and ranking, and stencil matching.\n- Improve dictionary and Xeno-canto import workflows.\n\n### Audio and processing\n- Browser imports upload the selected file contents; desktop imports can register paths in place.\n- Matching FLAC merges now keep continuous timestamps and validate the final duration; local outputs are placed beside their inputs when possible.\n- Improve clustering rerun safeguards and global-cluster refresh; preserve event-level labels and protect cluster-linked labels and user-named global clusters.\n- Add multi-select job deletion, confirmation, failed-only selection and retry of failed removals.\n\n### AI and documentation\n- Add in-app Groq/Claude credential setup and provider verification.\n- Restore and update architecture, database and workflow documentation, and add a change tracker.",
     "mandatory": false,
     "minVersion": "1.0.0",
     "schemaMigrations": [
@@ -37,5 +34,6 @@
             "sha256": "6d5c072fa80408cdbc801fbaaa8cb22aae2dc9d8f6458ebe72a37d18629a65f4",
             "fileSize": "694634276"
         }
-    ]
+    ],
+    "patchUrl": "https://github.com/anamtya-tech/Chatak_Releases/releases/download/v6.3.9/Chatak-Patch-6.3.9.zip"
 }
