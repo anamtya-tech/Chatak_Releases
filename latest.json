@@ -1,13 +1,13 @@
 {
-    "version": "6.3.9",
-    "releaseDate": "2026-12-26T10:14:21Z",
+    "version": "6.3.10",
+    "releaseDate": "2026-12-26T12:07:10Z",
     "updateType": "full",
-    "baseVersion": "6.3.9",
-    "baseDownloadUrl": "https://github.com/anamtya-tech/Chatak_Releases/releases/download/v6.3.9/Chatak-Setup-6.3.9.exe",
-    "downloadUrl": "https://github.com/anamtya-tech/Chatak_Releases/releases/download/v6.3.9/Chatak-Setup-6.3.9.exe",
-    "sha256": "21962edd4acbe2a57b8894bdc76a193bbc44b92d0cfbb65595aa8709f4d4ba15",
-    "fileSize": "420975804",
-    "changelog": "## What's New in v6.3.9\n\n### Annotation and dictionary\n- Synchronize the annotation timeline and ground-truth comparison, and restore the last event and viewport when returning to annotation.\n- Improve grouped annotation, template playback and ranking, and stencil matching.\n- Improve dictionary and Xeno-canto import workflows.\n\n### Audio and processing\n- Browser imports upload the selected file contents; desktop imports can register paths in place.\n- Matching FLAC merges now keep continuous timestamps and validate the final duration; local outputs are placed beside their inputs when possible.\n- Improve clustering rerun safeguards and global-cluster refresh; preserve event-level labels and protect cluster-linked labels and user-named global clusters.\n- Add multi-select job deletion, confirmation, failed-only selection and retry of failed removals.\n\n### AI and documentation\n- Add in-app Groq/Claude credential setup and provider verification.\n- Restore and update architecture, database and workflow documentation, and add a change tracker.",
+    "baseVersion": "6.3.10",
+    "baseDownloadUrl": "https://github.com/anamtya-tech/Chatak_Releases/releases/download/v6.3.10/Chatak-Setup-6.3.10.exe",
+    "downloadUrl": "https://github.com/anamtya-tech/Chatak_Releases/releases/download/v6.3.10/Chatak-Setup-6.3.10.exe",
+    "sha256": "4d1889483734e3526a9156a5aaf59482e05a4d00cd58e1f965da1d72b7da7b73",
+    "fileSize": "420966574",
+    "changelog": "## What's New in v6.3.10\n\n### Startup and browser fix\n- Fix a Windows startup failure where an already-applied migration was rejected only because Git checked it out with CRLF line endings.\n- Accept equivalent LF and CRLF checksums while continuing to reject genuine SQL edits. Existing data is not changed or deleted.\n- Follow the live local PostgreSQL port when the desktop database restarts, so a running browser backend reconnects without a restart.\n\n### Included from v6.3.9\n- Synchronized annotation and ground-truth timelines, grouped annotation, template playback/ranking and stencil matching.\n- Safer imports and merges, clustering rerun safeguards, and multi-select job deletion.\n- In-app Groq/Claude setup and restored architecture/workflow documentation.",
     "mandatory": false,
     "minVersion": "1.0.0",
     "schemaMigrations": [
@@ -35,5 +35,5 @@
             "fileSize": "694634276"
         }
     ],
-    "patchUrl": "https://github.com/anamtya-tech/Chatak_Releases/releases/download/v6.3.9/Chatak-Patch-6.3.9.zip"
+    "patchUrl": "https://github.com/anamtya-tech/Chatak_Releases/releases/download/v6.3.10/Chatak-Patch-6.3.10.zip"
 }
